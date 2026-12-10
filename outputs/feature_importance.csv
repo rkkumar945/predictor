@@ -1,0 +1,14 @@
+feature,coefficient,direction,abs_importance
+Orders in last 90 days,-0.37977467127631076,Reduces churn risk,0.37977467127631076
+Total spend,-0.36445547222303026,Reduces churn risk,0.36445547222303026
+Total orders,-0.30476371483277565,Reduces churn risk,0.30476371483277565
+Customer tenure (days),0.27033700010776945,Increases churn risk,0.27033700010776945
+Distinct products bought,-0.2632350289255362,Reduces churn risk,0.2632350289255362
+Total units bought,-0.2428159260877543,Reduces churn risk,0.2428159260877543
+Average order value,0.17490694779798463,Increases churn risk,0.17490694779798463
+Days since last purchase,0.16265751250332575,Increases churn risk,0.16265751250332575
+Cancellation rate,-0.13828304533190144,Reduces churn risk,0.13828304533190144
+Avg days between orders,0.09832313002608595,Increases churn risk,0.09832313002608595
+Cancelled orders,0.09282781010475505,Increases churn risk,0.09282781010475505
+Spend in last 90 days,0.08248312477310281,Increases churn risk,0.08248312477310281
+UK customer,-0.001763256732855125,Reduces churn risk,0.001763256732855125
